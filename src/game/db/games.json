@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1085,
+    "producer": "evolution",
+    "title": "Casino Malta Roulette",
+    "category": "roulette",
+    "theme": "other",
+    "has_freespins": false,
+    "feature_group": "lightning",
+    "devices": [
+      "desktop",
+      "mobile"
+    ],
+    "licenses": [
+      "BG",
+      "CW",
+      "EE",
+      "MT"
+    ],
+    "jackpot_type": "Not Available",
+    "forbid_bonus_play": false,
+    "lines": 0,
+    "payout": 0,
+    "volatility_rating": "None",
+    "has_jackpot": false,
+    "hd": true,
+    "restrictions": {},
+    "has_live": true
+  },
+  {
+    "id": 1228,
+    "producer": "evolution",
+    "title": "Crazy Coin Flip",
+    "category": "slots",
+    "theme": "luxury_life",
+    "has_freespins": false,
+    "feature_group": "lightning",
+    "devices": [
+      "desktop",
+      "mobile"
+    ],
+    "licenses": [
+      "BG",
+      "CA-ON",
+      "CW",
+      "EE",
+      "GR",
+      "MT",
+      "NL",
+      "ZA"
+    ],
+    "jackpot_type": "Not Available",
+    "forbid_bonus_play": true,
+    "lines": 0,
+    "payout": 0,
+    "volatility_rating": "None",
+    "has_jackpot": false,
+    "hd": true,
+    "restrictions": {},
+    "has_live": true
+  }
+]
